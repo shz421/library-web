@@ -150,12 +150,31 @@
         }
 
         .legal-cta-row {
-            margin: 4px 0 0;
+            margin: 14px 0 2px;
             text-align: center;
         }
 
         .legal-cta {
             overflow-wrap: anywhere;
+        }
+
+        .legal-cta-row .dmca-report-cta {
+            min-width: min(100%, 232px);
+            min-height: 52px;
+            padding: 0 28px;
+            font-size: 0.94rem;
+            line-height: 1.35;
+        }
+
+        .dmca-report-cta svg {
+            width: 18px;
+            height: 18px;
+            flex: 0 0 18px;
+            margin-right: 9px;
+        }
+
+        .dmca-report-cta span {
+            min-width: 0;
         }
 
         .legal-chip {
@@ -223,6 +242,455 @@
             margin-bottom: 0;
         }
 
+        .dmca-submit-card {
+            max-width: none;
+            margin: 0;
+            padding: 34px;
+            border: 0;
+            border-radius: 22px;
+            background: linear-gradient(145deg, rgba(21, 38, 56, 0.98), rgba(10, 19, 32, 0.99));
+            color: #e2e8f0;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045);
+        }
+
+        .dmca-submit-card h2 {
+            margin: 0 46px 10px 0;
+            padding: 0 0 16px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: clamp(1.35rem, 3vw, 1.7rem);
+            font-weight: 750;
+            letter-spacing: -0.02em;
+        }
+
+        .dmca-submit-card > p:not(.dmca-submit-status) {
+            margin: 0 0 22px;
+            color: #a9bdce;
+            line-height: 1.65;
+        }
+
+        .dmca-submit-card .form-group {
+            margin-bottom: 18px;
+        }
+
+        .dmca-submit-card label {
+            display: block;
+            margin-bottom: 8px;
+            color: #e8f4fa;
+            font-size: 0.9rem;
+            font-weight: 650;
+        }
+
+        .dmca-submit-card .form-control {
+            min-height: 48px;
+            border: 1px solid rgba(143, 194, 222, 0.22);
+            border-radius: 13px;
+            background: rgba(5, 13, 24, 0.72);
+            color: #fff;
+            transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+        }
+
+        .dmca-submit-card .form-control:focus {
+            border-color: rgba(87, 199, 255, 0.82);
+            background: rgba(5, 13, 24, 0.92);
+            box-shadow: 0 0 0 3px rgba(41, 182, 246, 0.15);
+        }
+
+        .dmca-submit-card textarea.form-control {
+            min-height: 150px;
+            padding-top: 13px;
+            resize: vertical;
+        }
+
+        .dmca-submit-card .form-control::placeholder {
+            color: #9aaaba;
+        }
+
+        .dmca-submit-card input[type="file"] {
+            min-height: 50px;
+            padding: 8px;
+            color: #b9ccda;
+        }
+
+        .dmca-submit-card input[type="file"]::file-selector-button {
+            min-height: 32px;
+            margin-right: 10px;
+            padding: 0 12px;
+            border: 1px solid rgba(87, 199, 255, 0.35);
+            border-radius: 9px;
+            background: rgba(41, 182, 246, 0.1);
+            color: #dff5ff;
+            font-weight: 600;
+        }
+
+        .dmca-photo-input {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            margin: -1px;
+            padding: 0;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        .dmca-photo-picker {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            width: 100%;
+            min-height: 88px;
+            padding: 15px 16px;
+            border: 1px dashed rgba(143, 194, 222, 0.32);
+            border-radius: 16px;
+            background: rgba(5, 13, 24, 0.48);
+            color: #e2e8f0;
+            font-family: inherit;
+            text-align: left;
+            cursor: pointer;
+            transition: background 0.18s ease, border-color 0.18s ease;
+        }
+
+        .dmca-photo-picker:hover,
+        .dmca-photo-picker:focus-visible {
+            border-color: rgba(87, 199, 255, 0.62);
+            background: rgba(41, 182, 246, 0.07);
+        }
+
+        .dmca-photo-picker:focus-visible {
+            outline: 2px solid rgba(87, 199, 255, 0.55);
+            outline-offset: 2px;
+        }
+
+        .dmca-photo-icon {
+            display: grid;
+            place-items: center;
+            width: 46px;
+            height: 46px;
+            flex: 0 0 46px;
+            border-radius: 13px;
+            background: rgba(41, 182, 246, 0.12);
+            color: #73dcff;
+        }
+
+        .dmca-photo-icon svg {
+            width: 22px;
+            height: 22px;
+        }
+
+        .dmca-photo-copy {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            min-width: 0;
+        }
+
+        .dmca-photo-title {
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 650;
+        }
+
+        .dmca-photo-hint {
+            color: #93a8bb;
+            font-size: 0.78rem;
+            line-height: 1.35;
+        }
+
+        .dmca-photo-chevron {
+            display: inline-flex;
+            width: 18px;
+            height: 18px;
+            flex: 0 0 18px;
+            margin-left: auto;
+            color: #6f8498;
+        }
+
+        .dmca-photo-chevron svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .dmca-photo-summary {
+            min-height: 1.25em;
+            margin: 9px 2px 0;
+            overflow: hidden;
+            color: #9fb6c8;
+            font-size: 0.78rem;
+            line-height: 1.4;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .dmca-photo-summary.is-valid {
+            color: #8ff0c2;
+        }
+
+        .dmca-photo-summary.is-error {
+            color: #ffb1b1;
+        }
+
+        .dmca-photo-required {
+            display: inline-flex;
+            align-items: center;
+            margin-left: 8px;
+            padding: 2px 8px;
+            border: 1px solid rgba(87, 199, 255, 0.28);
+            border-radius: 999px;
+            background: rgba(41, 182, 246, 0.1);
+            color: #9fe4ff;
+            font-size: 0.64rem;
+            font-weight: 650;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            vertical-align: middle;
+        }
+
+        #dmca-book-search-button {
+            min-height: 48px;
+            padding: 0 18px;
+            border: 1px solid rgba(87, 199, 255, 0.38);
+            border-radius: 0 13px 13px 0;
+            background: rgba(41, 182, 246, 0.1);
+            color: #dff5ff;
+            font-weight: 650;
+            transition: background 0.18s ease, border-color 0.18s ease;
+        }
+
+        #dmca-book-search-button:hover {
+            border-color: rgba(87, 199, 255, 0.75);
+            background: rgba(41, 182, 246, 0.2);
+        }
+
+        #dmca-book-search-button:focus,
+        #dmca-book-search-button:active {
+            border-color: rgba(87, 199, 255, 0.75);
+            background: rgba(41, 182, 246, 0.2);
+            color: #fff;
+            box-shadow: none;
+        }
+
+        #dmca-book-results {
+            display: grid;
+            gap: 6px;
+            max-height: 260px;
+            overflow-y: auto;
+            padding: 0;
+            color: #a9bdce;
+            font-size: 0.88rem;
+        }
+
+        #dmca-book-results:empty {
+            display: none;
+        }
+
+        #dmca-book-results::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        #dmca-book-results::-webkit-scrollbar-thumb {
+            border-radius: 999px;
+            background: rgba(143, 194, 222, 0.25);
+        }
+
+        #dmca-book-results .list-group-item {
+            display: block;
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid rgba(143, 194, 222, 0.16);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.04);
+            color: #dcecf7;
+            font-family: inherit;
+            font-size: 0.88rem;
+            text-align: left;
+            transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+        }
+
+        #dmca-book-results .list-group-item:hover,
+        #dmca-book-results .list-group-item:focus-visible {
+            border-color: rgba(87, 199, 255, 0.42);
+            background: rgba(41, 182, 246, 0.12);
+            color: #fff;
+        }
+
+        #dmca-book-results .list-group-item:focus-visible {
+            outline: 2px solid rgba(87, 199, 255, 0.55);
+            outline-offset: 2px;
+        }
+
+        #dmca-book-results .list-group-item.active {
+            border-color: rgba(87, 199, 255, 0.6);
+            background: rgba(41, 182, 246, 0.18);
+            color: #fff;
+        }
+
+        #dmca-book-results .list-group-item.active::after {
+            content: "✓";
+            float: right;
+            color: #73dcff;
+            font-weight: 700;
+        }
+
+        .dmca-selected-books {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .dmca-selected-books:empty {
+            display: none;
+        }
+
+        .dmca-selected-book {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            max-width: 100%;
+            min-height: 30px;
+            padding: 3px 4px 3px 11px;
+            border: 1px solid rgba(87, 199, 255, 0.26);
+            border-radius: 999px;
+            background: rgba(41, 182, 246, 0.1);
+            color: #e6f5fc;
+            font-size: 0.78rem;
+            line-height: 1.3;
+        }
+
+        .dmca-selected-book-title {
+            min-width: 0;
+            max-width: min(58vw, 240px);
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+
+        .dmca-remove-book {
+            display: inline-grid;
+            place-items: center;
+            width: 22px;
+            height: 22px;
+            flex: 0 0 22px;
+            padding: 0;
+            border: 1px solid transparent;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.08);
+            color: #b9ccda;
+            line-height: 1;
+            cursor: pointer;
+            transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+        }
+
+        .dmca-remove-book svg {
+            width: 12px;
+            height: 12px;
+        }
+
+        .dmca-remove-book:hover,
+        .dmca-remove-book:focus-visible {
+            border-color: rgba(255, 129, 129, 0.5);
+            background: rgba(255, 100, 100, 0.14);
+            color: #ffd8d8;
+        }
+
+        .dmca-remove-book:focus-visible {
+            outline: 2px solid rgba(255, 129, 129, 0.5);
+            outline-offset: 1px;
+        }
+
+        .dmca-submit-actions {
+            display: flex;
+            justify-content: center;
+            padding-top: 2px;
+        }
+
+        #dmca-submit-button {
+            display: inline-flex;
+            min-width: 210px;
+            min-height: 50px;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 24px;
+            border: 0;
+            border-radius: 999px;
+            background: linear-gradient(115deg, #29b6f6, #73dcff);
+            color: #071522;
+            font-weight: 700;
+            box-shadow: 0 8px 24px rgba(41, 182, 246, 0.24);
+            transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
+        }
+
+        #dmca-submit-button:hover:not(:disabled) {
+            transform: translateY(-2px);
+            filter: brightness(1.05);
+            box-shadow: 0 12px 28px rgba(41, 182, 246, 0.32);
+        }
+
+        #dmca-submit-button:disabled {
+            cursor: wait;
+            opacity: 0.65;
+        }
+
+        .dmca-submit-status {
+            min-height: 24px;
+            margin: 14px 0 0;
+            color: #b6d5e6;
+            text-align: center;
+        }
+
+        .dmca-dialog {
+            position: relative;
+            width: min(92vw, 800px);
+            max-width: none;
+            max-height: 92vh;
+            overflow: auto;
+            padding: 0;
+            border: 1px solid rgba(106, 204, 247, 0.3);
+            border-radius: 22px;
+            background: #0e1c2b;
+            box-shadow: 0 32px 100px rgba(0, 0, 0, 0.62), 0 0 50px rgba(41, 182, 246, 0.1);
+            color: #e2e8f0;
+            color-scheme: dark;
+            animation: dmca-dialog-in 0.2s ease-out;
+        }
+
+        .dmca-dialog::backdrop {
+            background: rgba(3, 8, 16, 0.78);
+            backdrop-filter: blur(5px);
+        }
+
+        .dmca-dialog-close {
+            position: absolute;
+            z-index: 2;
+            top: 18px;
+            right: 18px;
+            display: inline-grid;
+            place-items: center;
+            width: 38px;
+            height: 38px;
+            padding: 0;
+            border: 1px solid rgba(190, 220, 238, 0.18);
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.06);
+            color: #d6e7f1;
+            font-size: 1.35rem;
+            line-height: 1;
+            transition: color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+        }
+
+        .dmca-dialog-close:hover {
+            transform: rotate(90deg);
+            background: rgba(255, 255, 255, 0.13);
+            color: #fff;
+        }
+
+        @keyframes dmca-dialog-in {
+            from { opacity: 0; transform: translateY(10px) scale(0.985); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
         @media (max-width: 991px) {
             .legal-langs {
                 grid-template-columns: 1fr;
@@ -248,6 +716,26 @@
             }
 
             .legal-cta {
+                width: 100%;
+            }
+
+            .dmca-submit-card {
+                padding: 26px 18px 22px;
+                border-radius: 20px;
+            }
+
+            .dmca-dialog {
+                width: calc(100vw - 20px);
+                max-height: 94vh;
+                border-radius: 20px;
+            }
+
+            .dmca-dialog-close {
+                top: 12px;
+                right: 12px;
+            }
+
+            #dmca-submit-button {
                 width: 100%;
             }
         }
@@ -312,6 +800,50 @@
                     </div>
                 </div>
             </section>
+
+            <dialog class="dmca-dialog" id="dmca-submit-dialog" aria-labelledby="dmca-submit-title">
+                    <button class="dmca-dialog-close" id="dmca-dialog-close" type="button" aria-label="Close">&times;</button>
+                    <form class="dmca-submit-card" id="dmca-submit-form">
+                        <h2 id="dmca-submit-title">DMCA Take Down</h2>
+                        <p>Submit a takedown request with the book, details, and exactly 3 proof photos.</p>
+                        <div class="form-group">
+                            <label for="dmca-book-search">Book</label>
+                            <div class="input-group">
+                                <input class="form-control" id="dmca-book-search" type="search" minlength="2" maxlength="120" placeholder="Search the book catalog" autocomplete="off">
+                                <div class="input-group-append"><button class="btn btn-outline-light" type="button" id="dmca-book-search-button">Search</button></div>
+                            </div>
+                            <div id="dmca-book-results" class="list-group mt-2" aria-live="polite"></div>
+                            <div id="dmca-selected-books" class="dmca-selected-books mt-2" aria-live="polite"></div>
+                            <input id="dmca-book-ids" name="book_ids" type="hidden">
+                            <input id="dmca-book-titles" name="book_titles" type="hidden">
+                        </div>
+                        <div class="form-group">
+                            <label for="dmca-description">Request details</label>
+                            <textarea class="form-control" id="dmca-description" name="description" minlength="10" maxlength="5000" required></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="dmca-photos">Proof photos <span class="dmca-photo-required">exactly 3</span></label>
+                            <input class="dmca-photo-input" id="dmca-photos" name="photos" type="file" accept="image/jpeg,image/png,image/webp" multiple tabindex="-1" aria-hidden="true">
+                            <button class="dmca-photo-picker" type="button" id="dmca-photo-button" aria-controls="dmca-photos">
+                                <span class="dmca-photo-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h3l2-2h6l2 2h3a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="4"/></svg></span>
+                                <span class="dmca-photo-copy">
+                                    <span class="dmca-photo-title" id="dmca-photo-title">Choose 3 photos</span>
+                                    <span class="dmca-photo-hint">JPG, PNG or WebP · max 2 MB each</span>
+                                </span>
+                                <span class="dmca-photo-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></span>
+                            </button>
+                            <p class="dmca-photo-summary" id="dmca-photo-summary" aria-live="polite">0 of 3 selected</p>
+                        </div>
+                        <div class="form-group" style="position:absolute;left:-10000px" aria-hidden="true">
+                            <label for="dmca-website">Leave this field empty</label>
+                            <input id="dmca-website" name="website" type="text" tabindex="-1" autocomplete="off">
+                        </div>
+                        <div class="dmca-submit-actions">
+                            <button type="submit" id="dmca-submit-button">Submit request</button>
+                        </div>
+                        <p class="dmca-submit-status" id="dmca-submit-status" role="status" aria-live="polite"></p>
+                    </form>
+            </dialog>
         </main>
 
         <footer class="saw-footer">
@@ -340,6 +872,10 @@
     <script>
         (function () {
             var API_URL = 'https://lib.sawlai.com/json/Others/DMCA.json';
+            var isProductionSite = location.hostname === 'sawlai.com' || location.hostname === 'www.sawlai.com';
+            var REPORTS_API_URL = isProductionSite
+                ? 'https://lib.sawlai.com/v2/reports/web-dmca'
+                : '/__preview/dmca-submit';
             var SLOT = '';
             var container = document.getElementById('dmca-content');
             var MAILTO_LIMIT = 1900;
@@ -387,8 +923,16 @@
                 if (key === 'home') return '/';
                 if (key === 'dmca' || key === 'copyright') return 'dmca';
                 if (key === 'about') return 'about-us';
-                if (key === 'reports') return mailtoHref('sawlai.library@gmail.com', 'Report - Sawlai Library', '');
+                if (key === 'reports' || key === 'report' || key === 'reportsactivity' || key === 'reportactivity') return '#dmca-submit-dialog';
                 return '/';
+            };
+
+            var REPORT_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg>';
+            var MAIL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>';
+
+            var ctaLink = function (href, display, icon) {
+                return '<a class="community-link legal-cta dmca-report-cta" href="' + escapeHtml(href) + '">' +
+                    icon + '<span>' + escapeHtml(String(display == null ? '' : display).trim()) + '</span></a>';
             };
 
             var renderSection = function (raw) {
@@ -407,6 +951,8 @@
 
                 out = out.replace(/\[([^\]]+)\]\(email=([\s\S]*?)\)(?=\s*(?:\n|$))/g,
                     function (match, display, params) {
+                        var text = String(display == null ? '' : display).trim();
+                        if (/^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$/.test(text)) return '';
                         var rest = params;
                         var subject = '';
                         var body = '';
@@ -420,9 +966,7 @@
                             subject = rest.slice(at + 9);
                             rest = rest.slice(0, at);
                         }
-                        return keep('<a class="community-link legal-cta" href="' +
-                            escapeHtml(mailtoHref(rest, subject, body)) + '">' +
-                            escapeHtml(display.trim()) + '</a>', true);
+                        return keep(ctaLink(mailtoHref(rest, subject, body), text, MAIL_ICON), true);
                     });
 
                 out = out.replace(/\[([^\]]+)\]\(link=([\s\S]*?)\)(?=\s*(?:\n|$))/g,
@@ -435,8 +979,12 @@
 
                 out = out.replace(/\[([^\]]+)\]\(activity=([^)]+)\)/g,
                     function (match, display, activity) {
+                        var key = String(activity == null ? '' : activity).trim().toLowerCase();
+                        if (key === 'reports' || key === 'report' || key === 'reportsactivity' || key === 'reportactivity') {
+                            return keep(ctaLink('#dmca-submit-dialog', display, REPORT_ICON), true);
+                        }
                         return keep('<a class="legal-chip" href="' + escapeHtml(activityHref(activity)) +
-                            '">' + escapeHtml(display.trim()) + '</a>');
+                            '">' + escapeHtml(String(display == null ? '' : display).trim()) + '</a>');
                     });
 
                 out = out.replace(/\[([^\]]+)\]\(fetch=([^)]+)\)/g,
@@ -444,12 +992,7 @@
                         return keep('<a class="legal-chip" href="/">' + escapeHtml(display.trim()) + '</a>');
                     });
 
-                out = out.replace(/\[([^\]]*@[^\]]+\.[A-Za-z]{2,})\]/g,
-                    function (match, email) {
-                        var clean = email.trim();
-                        return keep('<a href="mailto:' + escapeHtml(mailtoAddress(clean)) + '">' +
-                            escapeHtml(clean) + '</a>');
-                    });
+                out = out.replace(/\[([^\]]*@[^\]]+\.[A-Za-z]{2,})\]/g, '');
 
                 out = out.replace(/\[image\]\(([^)|]+)(?:\|(\d+))?(?:\|(\d+))?\)/g,
                     function (match, url, w, h) {
@@ -461,6 +1004,8 @@
                             'style="max-width:' + width + 'px;max-height:' + height +
                             'px;border-radius:12px;vertical-align:middle;">');
                     });
+
+                out = out.replace(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/g, '');
 
                 out = out.replace(/<br\s*\/?>/gi, function () {
                     return keep('<br>');
@@ -575,6 +1120,223 @@
                         '<p style="font-size:0.85rem;opacity:0.75;">' + escapeHtml(err.message) + '</p>' +
                         '</div>';
                 });
+
+            var dmcaForm = document.getElementById('dmca-submit-form');
+            var dmcaDialog = document.getElementById('dmca-submit-dialog');
+            var dmcaDialogClose = document.getElementById('dmca-dialog-close');
+            var dmcaStatus = document.getElementById('dmca-submit-status');
+            var dmcaButton = document.getElementById('dmca-submit-button');
+            var bookQuery = document.getElementById('dmca-book-search');
+            var bookSearchButton = document.getElementById('dmca-book-search-button');
+            var bookResults = document.getElementById('dmca-book-results');
+            var selectedBooksContainer = document.getElementById('dmca-selected-books');
+            var selectedBookIds = document.getElementById('dmca-book-ids');
+            var selectedBookTitles = document.getElementById('dmca-book-titles');
+            var selectedBooks = [];
+            var photoInput = document.getElementById('dmca-photos');
+            var photoButton = document.getElementById('dmca-photo-button');
+            var photoTitle = document.getElementById('dmca-photo-title');
+            var photoSummary = document.getElementById('dmca-photo-summary');
+
+            container.addEventListener('click', function (event) {
+                var link = event.target.closest('a[href="#dmca-submit-dialog"]');
+                if (!link) return;
+                event.preventDefault();
+                if (typeof dmcaDialog.showModal === 'function') dmcaDialog.showModal();
+                else dmcaDialog.setAttribute('open', '');
+                dmcaDialogClose.focus({ preventScroll: true });
+                dmcaDialog.scrollTop = 0;
+                window.requestAnimationFrame(function () {
+                    dmcaDialog.scrollTop = 0;
+                });
+                window.setTimeout(function () {
+                    dmcaDialog.scrollTop = 0;
+                }, 60);
+            });
+            dmcaDialogClose.addEventListener('click', function () {
+                if (typeof dmcaDialog.close === 'function') dmcaDialog.close();
+                else dmcaDialog.removeAttribute('open');
+            });
+
+            var renderSelectedBooks = function () {
+                selectedBooksContainer.replaceChildren();
+                Array.from(bookResults.querySelectorAll('[data-book-id]')).forEach(function (option) {
+                    var selected = selectedBooks.some(function (book) { return book.id === option.dataset.bookId; });
+                    option.classList.toggle('active', selected);
+                    option.setAttribute('aria-pressed', selected ? 'true' : 'false');
+                });
+                selectedBooks.forEach(function (book) {
+                    var chip = document.createElement('span');
+                    chip.className = 'dmca-selected-book';
+                    var labelText = book.title + (book.author ? ' — ' + book.author : '');
+                    chip.title = labelText;
+                    var label = document.createElement('span');
+                    label.className = 'dmca-selected-book-title';
+                    label.textContent = labelText;
+                    var remove = document.createElement('button');
+                    remove.type = 'button';
+                    remove.className = 'dmca-remove-book';
+                    remove.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>';
+                    remove.setAttribute('aria-label', 'Remove ' + book.title);
+                    remove.setAttribute('title', 'Remove');
+                    remove.addEventListener('click', function () {
+                        selectedBooks = selectedBooks.filter(function (selected) { return selected.id !== book.id; });
+                        renderSelectedBooks();
+                    });
+                    chip.appendChild(label);
+                    chip.appendChild(remove);
+                    selectedBooksContainer.appendChild(chip);
+                });
+                selectedBookIds.value = JSON.stringify(selectedBooks.map(function (book) { return book.id; }));
+                selectedBookTitles.value = JSON.stringify(selectedBooks);
+            };
+
+            var selectedPhotoFiles = function () {
+                return Array.prototype.slice.call(photoInput.files || []);
+            };
+
+            var renderPhotoSelection = function () {
+                var files = selectedPhotoFiles();
+                var tooLarge = files.some(function (file) { return file.size > 2 * 1024 * 1024; });
+                var valid = files.length === 3 && !tooLarge;
+                var names = files.map(function (file) { return file.name; }).join(', ');
+                var remaining = Math.max(0, 3 - files.length);
+                photoTitle.textContent = files.length === 0
+                    ? 'Choose 3 photos'
+                    : (files.length === 3 ? '3 photos selected' : (files.length > 3 ? 'Too many photos selected' : 'Select ' + remaining + ' more'));
+                photoSummary.textContent = files.length + ' of 3 selected' +
+                    (tooLarge ? ' · max 2 MB each' : (names ? ' · ' + names : ''));
+                photoSummary.classList.toggle('is-valid', valid);
+                photoSummary.classList.toggle('is-error', files.length > 0 && !valid);
+            };
+
+            photoButton.addEventListener('click', function () {
+                photoInput.click();
+            });
+            photoInput.addEventListener('change', renderPhotoSelection);
+
+            var searchBooks = function () {
+                var query = bookQuery.value.trim();
+                if (query.length < 2) {
+                    bookResults.textContent = 'Enter at least 2 characters.';
+                    return;
+                }
+                bookSearchButton.disabled = true;
+                bookResults.textContent = 'Searching…';
+                fetch('https://lib.sawlai.com/v2/search?q=' + encodeURIComponent(query) + '&limit=10')
+                    .then(function (response) {
+                        if (!response.ok) throw new Error('Book search failed.');
+                        return response.json();
+                    })
+                    .then(function (payload) {
+                        bookResults.replaceChildren();
+                        (Array.isArray(payload.data) ? payload.data : []).forEach(function (book) {
+                            if (!book || !book.ID || !book.Title) return;
+                            var option = document.createElement('button');
+                            option.type = 'button';
+                            option.className = 'list-group-item list-group-item-action';
+                            option.dataset.bookId = String(book.ID);
+                            var author = String(book.Author || book.author || '').trim();
+                            option.textContent = String(book.Title) + (author ? ' — ' + author : '');
+                            option.addEventListener('click', function () {
+                                var id = String(book.ID);
+                                if (selectedBooks.some(function (selected) { return selected.id === id; })) return;
+                                if (selectedBooks.length >= 20) {
+                                    dmcaStatus.textContent = 'Select up to 20 books.';
+                                    return;
+                                }
+                                selectedBooks.push({ id: id, title: String(book.Title), author: author });
+                                renderSelectedBooks();
+                            });
+                            bookResults.appendChild(option);
+                        });
+                        if (!bookResults.childElementCount) bookResults.textContent = 'No books found.';
+                    })
+                    .catch(function (error) { bookResults.textContent = error.message; })
+                    .finally(function () { bookSearchButton.disabled = false; });
+            };
+            bookSearchButton.addEventListener('click', searchBooks);
+            bookQuery.addEventListener('keydown', function (event) {
+                if (event.key === 'Enter') { event.preventDefault(); searchBooks(); }
+            });
+            bookQuery.addEventListener('input', function () {
+                bookResults.replaceChildren();
+            });
+
+            var getWebReferenceId = function () {
+                var key = 'sawlai_dmca_web_reference';
+                try {
+                    var existing = localStorage.getItem(key);
+                    if (existing && /^[0-9a-f-]{36}$/i.test(existing)) return 'web:' + existing;
+                    var next = typeof crypto !== 'undefined' && crypto.randomUUID
+                        ? crypto.randomUUID()
+                        : 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g, function (ch) {
+                            var value = Math.random() * 16 | 0;
+                            return (ch === 'x' ? value : (value & 3 | 8)).toString(16);
+                        });
+                    localStorage.setItem(key, next);
+                    return 'web:' + next;
+                } catch (error) {
+                    return 'web:' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+                }
+            };
+
+            dmcaForm.addEventListener('submit', function (event) {
+                event.preventDefault();
+                if (!dmcaForm.reportValidity()) return;
+                var fields = new FormData(dmcaForm);
+                if (String(fields.get('website') || '').trim()) return;
+                var description = String(fields.get('description') || '').trim();
+                if (description.split(/\s+/).filter(Boolean).length < 10) {
+                    dmcaStatus.textContent = 'Please write at least 10 words in the request details.';
+                    return;
+                }
+                var photos = selectedPhotoFiles();
+                if (photos.length !== 3 || photos.some(function (photo) {
+                    return !photo.size || photo.size > 2 * 1024 * 1024;
+                })) {
+                    dmcaStatus.textContent = 'Choose exactly 3 photos, each no larger than 2 MB.';
+                    photoButton.focus();
+                    return;
+                }
+
+                if (!selectedBooks.length) {
+                    dmcaStatus.textContent = 'Search and select at least one book first.';
+                    bookQuery.focus();
+                    return;
+                }
+
+                dmcaButton.disabled = true;
+                dmcaStatus.textContent = 'Submitting…';
+                var submission = new FormData();
+                submission.append('book_ids', JSON.stringify(selectedBooks.map(function (book) { return book.id; })));
+                submission.append('book_titles', JSON.stringify(selectedBooks));
+                submission.append('description', description);
+                submission.append('web_id', getWebReferenceId());
+                submission.append('website', String(fields.get('website') || ''));
+                photos.forEach(function (photo) { submission.append('photos', photo); });
+                fetch(REPORTS_API_URL, {
+                    method: 'POST',
+                    body: submission
+                }).then(function (response) {
+                    return response.json().catch(function () { return {}; }).then(function (body) {
+                        if (!response.ok) throw new Error(body.error || 'Could not submit the request.');
+                        dmcaForm.reset();
+                        bookQuery.value = '';
+                        bookResults.replaceChildren();
+                        selectedBooks = [];
+                        renderSelectedBooks();
+                        renderPhotoSelection();
+                        dmcaStatus.textContent = body.preview
+                            ? 'Local preview only — this request was not sent to Sawlai.'
+                            : 'Your request was submitted. Reference: ' + (body.reportId || 'received');
+                    });
+                }).catch(function (error) {
+                    dmcaStatus.textContent = error.message || 'Could not submit the request. Please try again.';
+                }).finally(function () {
+                    dmcaButton.disabled = false;
+                });
+            });
         })();
     </script>
 </body>
