@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sawlai readers leaderboard and completed books.">
+    <meta name="description" content="Explore Sawlai Library's reader leaderboard, completed books, and public reading profiles. Track your reading progress and share your profile.">
     <title>Readers - Sawlai Library</title>
-    <link rel="icon" type="image/png" href="assets/images/app-logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Noto+Sans+Myanmar:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -15,16 +15,98 @@
     <link rel="stylesheet" href="assets/styles/aos.css">
     <link rel="stylesheet" href="assets/styles/style.css">
     <link rel="stylesheet" href="assets/styles/responsive.css">
-    <link rel="stylesheet" href="assets/styles/site.css?v=18">
+    <link rel="stylesheet" href="assets/styles/site.css?v=23">
     <link rel="stylesheet" href="assets/styles/mobile-nav.css?v=2">
     <link rel="stylesheet" href="assets/styles/library-theme.css">
+    <link rel="canonical" href="https://sawlai.com/readers">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0b1020">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <meta property="og:site_name" content="Sawlai Library">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Reader Leaderboard & Completed Books | Sawlai Library">
+    <meta property="og:description" content="Explore Sawlai Library's reader leaderboard, completed books, and public reading profiles. Track your reading progress and share your profile.">
+    <meta property="og:url" content="https://sawlai.com/readers">
+    <meta property="og:image" content="https://sawlai.com/assets/images/og-cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sawlai Library - Myanmar and English books, audiobooks, and offline reading">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Reader Leaderboard & Completed Books | Sawlai Library">
+    <meta name="twitter:description" content="Explore Sawlai Library's reader leaderboard, completed books, and public reading profiles. Track your reading progress and share your profile.">
+    <meta name="twitter:image" content="https://sawlai.com/assets/images/og-cover.png">
+    <meta name="twitter:image:alt" content="Sawlai Library - Myanmar and English books, audiobooks, and offline reading">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sawlai.com/#organization",
+          "name": "Sawlai Library",
+          "url": "https://sawlai.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://sawlai.com/assets/images/app-logo.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "A digital library for Myanmar and English books, audiobooks, and offline reading."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sawlai.com/#website",
+          "url": "https://sawlai.com/",
+          "name": "Sawlai Library",
+          "description": "A premium digital library for Myanmar and English books, audiobooks, and offline reading.",
+          "publisher": {
+            "@id": "https://sawlai.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://sawlai.com/readers#webpage",
+          "url": "https://sawlai.com/readers",
+          "name": "Reader Leaderboard & Completed Books | Sawlai Library",
+          "description": "Explore Sawlai Library's reader leaderboard, completed books, and public reading profiles. Track your reading progress and share your profile.",
+          "isPartOf": {
+            "@id": "https://sawlai.com/#website"
+          },
+          "inLanguage": "en",
+          "breadcrumb": {
+            "@id": "https://sawlai.com/readers#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sawlai.com/readers#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sawlai.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Readers",
+              "item": "https://sawlai.com/readers"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
     <div class="page_wrapper sawlai_site">
         <div id="preloader" aria-hidden="true">
             <div class="brand-loader">
-                <img src="assets/images/app-logo.png" alt="Sawlai Library">
+                <img src="assets/images/app-logo.webp" alt="Sawlai Library" width="128" height="128">
                 <p>Sawlai Library</p>
                 <div id="loader"></div>
             </div>
@@ -34,7 +116,7 @@
             <div class="container">
                 <nav class="navbar navbar-expand-lg saw-nav" aria-label="Main Navigation">
                     <a class="navbar-brand saw-brand" href="/">
-                        <img src="assets/images/app-logo.png" alt="Sawlai Library Logo">
+                        <img src="assets/images/app-logo.webp" alt="Sawlai Library Logo" width="128" height="128">
                         <span>Sawlai Library</span>
                     </a>
 
@@ -60,7 +142,7 @@
                     <div class="reader-head" data-aos="fade-up">
                         <p class="eyebrow">Public Reading</p>
                         <h1 id="reader-list-title">Reader Leaderboard</h1>
-                        <p class="reader-sub">စာဖတ်ချိန် သတ်မှတ်ချက် ပြည့်မီသော စာဖတ်သူများကို ဝက်ဆိုဒ်စာမျက်နာများတွင် စာဖတ်သူနာမည် နှင့် စာအုပ်စာရင်းများအား ဒီနေရာတွင် မြင်တွေ့နိင်အောင် လုပ်ဆောင်ပေးထားပါပြီး မီမီ ပရိုဖိုင်များအား မျှဝေနိင်ပါသည်။ စာအုပ်ဖတ်နည်းများကို အောက်မှာ နှိပ်ပြီးလေ့လာပါ။ </p>
+                        <p class="reader-sub" lang="my">စာဖတ်ချိန် သတ်မှတ်ချက် ပြည့်မီသော စာဖတ်သူများကို ဝက်ဆိုဒ်စာမျက်နာများတွင် စာဖတ်သူနာမည် နှင့် စာအုပ်စာရင်းများအား ဒီနေရာတွင် မြင်တွေ့နိင်အောင် လုပ်ဆောင်ပေးထားပါပြီး မီမီ ပရိုဖိုင်များအား မျှဝေနိင်ပါသည်။ စာအုပ်ဖတ်နည်းများကို အောက်မှာ နှိပ်ပြီးလေ့လာပါ။ </p>
                         <a class="btn-premium reader-about-link" href="about-us#reading-guide">How to get your books listed <span aria-hidden="true">→</span></a>
                     </div>
 
@@ -96,13 +178,16 @@
             <div class="container">
                 <div class="footer-top">
                     <a class="footer-brand" href="/">
-                        <img src="assets/images/app-logo.png" alt="Sawlai Library logo">
+                        <img src="assets/images/app-logo.webp" alt="Sawlai Library logo" width="128" height="128">
                         <span>Sawlai Library</span>
                     </a>
-                    <ul class="social-links" aria-label="Social links">
+                    <ul class="social-links" aria-label="Footer links">
+                        <li><a href="/">Home</a></li>
+                        <li><a href="/readers">Readers</a></li>
+                        <li><a href="/about-us">About</a></li>
+                        <li><a href="/privacy-policy">Privacy</a></li>
+                        <li><a href="/dmca">DMCA</a></li>
                         <li><a href="https://t.me/shz421" target="_blank" rel="noopener">Telegram</a></li>
-                        <li><a href="privacy-policy">Privacy</a></li>
-                        <li><a href="dmca">DMCA</a></li>
                     </ul>
                 </div>
                 <p class="copyright">Copyright 2024 - 2027  All Rights Reserved.</p>
@@ -110,11 +195,9 @@
         </footer>
     </div>
 
-    <script src="assets/scripts/jquery.js"></script>
-    <script src="assets/scripts/bootstrap.min.js"></script>
     <script src="assets/scripts/aos.js"></script>
-    <script src="assets/scripts/site.js?v=14"></script>
-    <script src="assets/js/mobile-nav.js?v=1"></script>
+    <script src="assets/scripts/site.js?v=17"></script>
+    <script src="assets/js/mobile-nav.js?v=2"></script>
 </body>
 
 </html>

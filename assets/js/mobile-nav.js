@@ -86,7 +86,7 @@
             '<div class="saw-drawer__panel" role="dialog" aria-modal="true" aria-labelledby="sawDrawerTitle">' +
             '<div class="saw-drawer__head">' +
             '<a class="saw-drawer__brand" href="/">' +
-            '<img src="assets/images/app-logo.png" alt="" width="40" height="40">' +
+            '<img src="assets/images/app-logo.webp" alt="" width="40" height="40">' +
             '<span id="sawDrawerTitle">Sawlai Library</span>' +
             "</a>" +
             '<button class="saw-drawer__close" type="button" aria-label="Close navigation menu" data-drawer-close>' + icon("close") + "</button>" +

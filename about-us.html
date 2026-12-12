@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Sawlai Library - our mission, values, and commitment to readers.">
+    <meta name="description" content="Learn about Sawlai Library's mission, reading community, book sources, copyright takedowns, and how to get your books listed.">
     <title>About Us - Sawlai Library</title>
-    <link rel="icon" type="image/png" href="assets/images/app-logo.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="assets/styles/aos.css">
     <link rel="stylesheet" href="assets/styles/style.css">
     <link rel="stylesheet" href="assets/styles/responsive.css">
-    <link rel="stylesheet" href="assets/styles/site.css?v=18">
+    <link rel="stylesheet" href="assets/styles/site.css?v=23">
     <link rel="stylesheet" href="assets/styles/mobile-nav.css?v=2">
     <style>
         .about-hero {
@@ -512,6 +512,94 @@
             background: var(--saw-accent-2);
         }
 
+        .about-difference-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 34px 54px;
+            max-width: 980px;
+            margin: 0 auto;
+            text-align: left;
+        }
+
+        .about-difference-group {
+            padding-top: 18px;
+            border-top: 1px solid var(--saw-border);
+        }
+
+        .about-difference-group-wide {
+            grid-column: 1 / -1;
+        }
+
+        .about-difference-group h3 {
+            margin: 0 0 14px;
+            color: #fff;
+            font-size: 1.05rem;
+            font-weight: 600;
+            line-height: 1.6;
+        }
+
+        .about-difference-list {
+            display: grid;
+            gap: 14px;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .about-difference-list li {
+            position: relative;
+            padding-left: 16px;
+            color: var(--saw-muted);
+            line-height: 1.8;
+        }
+
+        .about-difference-list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0.72em;
+            width: 5px;
+            height: 5px;
+            border-radius: 50%;
+            background: var(--saw-accent-2);
+        }
+
+        .about-difference-list h4 {
+            margin: 0 0 2px;
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 600;
+            line-height: 1.55;
+        }
+
+        .about-difference-list p {
+            margin: 0;
+            color: var(--saw-muted);
+            font-size: 0.9rem;
+            line-height: 1.8;
+        }
+
+        .about-difference-platforms {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .about-difference-platforms li {
+            padding: 6px 12px;
+            border: 1px solid var(--saw-border);
+            border-radius: 999px;
+            background: var(--saw-glass);
+        }
+
+        .about-difference-platforms li::before {
+            display: none;
+        }
+
+        .about-difference-platforms h4 {
+            font-size: 0.9rem;
+        }
+
         @media (max-width: 991px) {
             .about-stats-grid {
                 grid-template-columns: 1fr 1fr;
@@ -601,17 +689,108 @@
                 height: 32px;
                 font-size: 0.9rem;
             }
+
+            .about-difference-grid {
+                grid-template-columns: 1fr;
+                gap: 26px;
+            }
+
+            .about-difference-group-wide {
+                grid-column: auto;
+            }
         }
     </style>
     <link rel="stylesheet" href="assets/styles/library-theme.css">
     <link rel="stylesheet" href="assets/styles/about-redesign.css?v=3">
+    <link rel="canonical" href="https://sawlai.com/about-us">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="theme-color" content="#0b1020">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png">
+    <meta property="og:site_name" content="Sawlai Library">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About Sawlai Library | Myanmar Digital Library">
+    <meta property="og:description" content="Learn about Sawlai Library's mission, reading community, book sources, copyright takedowns, and how to get your books listed.">
+    <meta property="og:url" content="https://sawlai.com/about-us">
+    <meta property="og:image" content="https://sawlai.com/assets/images/og-cover.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Sawlai Library - Myanmar and English books, audiobooks, and offline reading">
+    <meta property="og:locale" content="en_US">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Sawlai Library | Myanmar Digital Library">
+    <meta name="twitter:description" content="Learn about Sawlai Library's mission, reading community, book sources, copyright takedowns, and how to get your books listed.">
+    <meta name="twitter:image" content="https://sawlai.com/assets/images/og-cover.png">
+    <meta name="twitter:image:alt" content="Sawlai Library - Myanmar and English books, audiobooks, and offline reading">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://sawlai.com/#organization",
+          "name": "Sawlai Library",
+          "url": "https://sawlai.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://sawlai.com/assets/images/app-logo.png",
+            "width": 512,
+            "height": 512
+          },
+          "description": "A digital library for Myanmar and English books, audiobooks, and offline reading."
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://sawlai.com/#website",
+          "url": "https://sawlai.com/",
+          "name": "Sawlai Library",
+          "description": "A premium digital library for Myanmar and English books, audiobooks, and offline reading.",
+          "publisher": {
+            "@id": "https://sawlai.com/#organization"
+          },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "AboutPage",
+          "@id": "https://sawlai.com/about-us#webpage",
+          "url": "https://sawlai.com/about-us",
+          "name": "About Sawlai Library | Myanmar Digital Library",
+          "description": "Learn about Sawlai Library's mission, reading community, book sources, copyright takedowns, and how to get your books listed.",
+          "isPartOf": {
+            "@id": "https://sawlai.com/#website"
+          },
+          "inLanguage": "en",
+          "breadcrumb": {
+            "@id": "https://sawlai.com/about-us#breadcrumb"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://sawlai.com/about-us#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://sawlai.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "About Us",
+              "item": "https://sawlai.com/about-us"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
     <div class="page_wrapper sawlai_site about-page">
         <div id="preloader" aria-hidden="true">
             <div class="brand-loader">
-                <img src="assets/images/app-logo.png" alt="Sawlai Library">
+                <img src="assets/images/app-logo.webp" alt="Sawlai Library" width="128" height="128">
                 <p>Sawlai Library</p>
                 <div id="loader"></div>
             </div>
@@ -621,7 +800,7 @@
             <div class="container">
                 <nav class="navbar navbar-expand-lg saw-nav" aria-label="Main Navigation">
                     <a class="navbar-brand saw-brand" href="/">
-                        <img src="assets/images/app-logo.png" alt="Sawlai Library Logo">
+                        <img src="assets/images/app-logo.webp" alt="Sawlai Library Logo" width="128" height="128">
                         <span>Sawlai Library</span>
                     </a>
 
@@ -649,10 +828,10 @@
                     <div class="section-head about-intro" data-aos="fade-up">
                         <div class="about-title-block">
                             <p class="eyebrow">About Us</p>
-                            <h1 id="about-title">Pocket Lib</h1>
+                            <h1 id="about-title">Sawlai Lib</h1>
                         </div>
                         <div class="about-intro-panel">
-                            <p class="about-lead">
+                            <p class="about-lead" lang="my">
                                 Sawlai Library သည် လူငယ်လူရွယ်တို့ စာဖတ်အား မြှင့်တင်ပေးနိုင်ရန် နှင့် စာအုပ်ပေါင်းစုံများကို တစ်နေရာတည်း ကြည့်ရှု၊ တိုက်ရိုက်ဖတ်နိုင်အောင် တည်ဆောက်ထားသော စာကြည့်တိုက်ဖြစ်ပါသည်။
                             </p>
                             <div class="hero-buttons" data-aos="fade-up" data-aos-delay="90">
@@ -663,40 +842,101 @@
                 </div>
             </section>
 
+            <section class="about-section about-glow-b" id="chooseus" aria-labelledby="about-difference-title">
+                <div class="container">
+                    <div class="about-head" data-aos="fade-up">
+                        <p class="eyebrow">Sawlai Library</p>
+                        <h2 id="about-difference-title">Why You Should Choose</h2>
+                        <p lang="my">စာအုပ်ဖတ်ရှုခြင်းအတွေ့အကြုံကို ပိုမိုပြည့်စုံစေမည့် အားသာချက်များ။</p>
+                    </div>
+                    <div class="about-difference-grid">
+                        <section class="about-difference-group" aria-labelledby="about-difference-books">
+                            <h3 id="about-difference-books" lang="my">စာအုပ်များနှင့် စာပေမျိုးစုံ</h3>
+                            <ul class="about-difference-list">
+                                <li>
+                                    <h4>30,000+ Books</h4>
+                                    <p lang="my">စာအုပ်ပေါင်း ၃၀,၀၀၀ ကျော်</p>
+                                </li>
+                                <li>
+                                    <h4 lang="my">တိုင်းရင်းသားစာပေ</h4>
+                                    <p lang="my">ကချင်၊ ကယား၊ ကရင်၊ ချင်း၊ ဗမာ၊ မွန်၊ ရခိုင်၊ ရှမ်း</p>
+                                </li>
+                                <li>
+                                    <h4 lang="my">ဘာသာရေးစာပေ</h4>
+                                    <p lang="my">ဗုဒ္ဓဘာသာ၊ ခရစ်ယာန်နှင့် မွတ်စလင်ဘာသာရေးစာအုပ်များ</p>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="about-difference-group" aria-labelledby="about-difference-reading">
+                            <h3 id="about-difference-reading" lang="my">ဖတ်ရှုမှုအတွေ့အကြုံ</h3>
+                            <ul class="about-difference-list">
+                                <li>
+                                    <h4>Offline Reading</h4>
+                                    <p lang="my">Download လုပ်ပြီး အင်တာနက်မရှိလည်း ဖတ်နိုင်ခြင်း</p>
+                                </li>
+                                <li>
+                                    <h4>Reading Sync</h4>
+                                    <p lang="my">အခြားဖုန်းမှ ဖတ်လက်စနေရာကို ပြန်ဆက်ဖတ်နိုင်ခြင်း</p>
+                                </li>
+                                <li>
+                                    <h4>Background Audio</h4>
+                                    <p lang="my">App ပိတ်ထားလည်း အသံစာအုပ် နားဆင်နိုင်ခြင်း</p>
+                                </li>
+                                <li>
+                                    <h4>PDF &amp; EPUB</h4>
+                                    <p lang="my">စာအုပ်ဖိုင်ပုံစံနှစ်မျိုးလုံးကို ထောက်ပံ့ခြင်း</p>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="about-difference-group" aria-labelledby="about-difference-tools">
+                            <h3 id="about-difference-tools" lang="my">အဆင်ပြေသော လုပ်ဆောင်ချက်များ</h3>
+                            <ul class="about-difference-list">
+                                <li>
+                                    <h4>Direct Book Links</h4>
+                                    <p lang="my">Link နှိပ်ရုံဖြင့် သက်ဆိုင်ရာစာအုပ်ကို တိုက်ရိုက်ဖွင့်နိုင်ခြင်း</p>
+                                </li>
+                                <li>
+                                    <h4>Add Your Books</h4>
+                                    <p lang="my">သုံးစွဲသူကိုယ်တိုင် စာအုပ်အသစ်ထည့်နိုင်ခြင်း</p>
+                                </li>
+                                <li>
+                                    <h4>Two-Device Support</h4>
+                                    <p lang="my">အကောင့်တစ်ခုတည်းကို ဖုန်းနှစ်လုံးတွင် အသုံးပြုနိုင်ခြင်း</p>
+                                </li>
+                            </ul>
+                        </section>
+
+                        <section class="about-difference-group" aria-labelledby="about-difference-platforms">
+                            <h3 id="about-difference-platforms" lang="my">Platform မျိုးစုံတွင် အသုံးပြုနိုင်ခြင်း</h3>
+                            <ul class="about-difference-list about-difference-platforms">
+                                <li><h4>Windows</h4></li>
+                                <li><h4>Android</h4></li>
+                                <li><h4>iOS</h4></li>
+                            </ul>
+                        </section>
+
+                        <section class="about-difference-group about-difference-group-wide" aria-labelledby="about-difference-design">
+                            <h3 id="about-difference-design" lang="my">ဒီဇိုင်းနှင့် အသုံးပြုရလွယ်ကူမှု</h3>
+                            <ul class="about-difference-list">
+                                <li>
+                                    <h4 lang="my">သေသပ်ပြီး ထူးခြားသော ဒီဇိုင်း</h4>
+                                    <p lang="my">စာအုပ်အမျိုးအစားအလိုက် စနစ်တကျ စီစဉ်ထားပြီး ဖတ်ရှုရလွယ်ကူသော User Interface။</p>
+                                </li>
+                            </ul>
+                        </section>
+                    </div>
+                </div>
+            </section>
+
             <section class="about-section about-glow-c" aria-labelledby="goals-title">
                 <div class="container">
                     <div class="about-head" data-aos="fade-up">
                         <p class="eyebrow">Our Goals</p>
                         <h2 id="goals-title">Our Common Goals</h2>
                     </div>
-                    <ol class="about-goals" id="about-goals" data-aos="fade-up" data-aos-delay="70"></ol>
-                </div>
-            </section>
-
-            <section class="about-section about-glow-b" aria-label="Why readers choose Sawlai">
-                <div class="container">
-                    <div class="about-head" data-aos="fade-up">
-                        <p class="eyebrow">Why Sawlai</p>
-                        <h2>Built for practical reading</h2>
-                    </div>
-                    <div class="about-stats-grid">
-                        <article class="about-stat" data-aos="fade-up">
-                            <strong>26000+</strong>
-                            <span>စာအုပ်နှင့် အသံစာအုပ်များ</span>
-                        </article>
-                        <article class="about-stat" data-aos="fade-up" data-aos-delay="70">
-                            <strong>Offline</strong>
-                            <span>ဒေါင်းလုဒ်လုပ်ပြီး ဖတ်ပါ</span>
-                        </article>
-                        <article class="about-stat" data-aos="fade-up" data-aos-delay="140">
-                            <strong>Audio</strong>
-                            <span>အသံဖြင့် နားဆင်နိင်</span>
-                        </article>
-                        <article class="about-stat" data-aos="fade-up" data-aos-delay="210">
-                            <strong>Multi Device</strong>
-                            <span>ဖုန်းနှင့် ကွန်ပျူတာ နှစ်မျိုးလုံး</span>
-                        </article>
-                    </div>
+                    <ol class="about-goals" id="about-goals" lang="my" data-aos="fade-up" data-aos-delay="70"></ol>
                 </div>
             </section>
 
@@ -706,8 +946,8 @@
                         <p class="eyebrow">For Readers</p>
                         <h2 id="reading-title">Getting your books listed</h2>
                     </div>
-                    <p class="about-prose" data-aos="fade-up" data-aos-delay="60">အက်ပ်တွင် ဖတ်ရှုပြီးသော စာအုပ်များကို ဝဘ်ဆိုက်ပေါ်တွင် ပေါ်လာစေရန် အောက်ပါအဆင့်များအတိုင်း လိုက်နာ ဖတ်ရှုပါက ဝက်ဆိုဒ်တွင် ဖော်ပြပါမည်။</p>
-                    <ol class="about-steps" data-aos="fade-up" data-aos-delay="90">
+                    <p class="about-prose" lang="my" data-aos="fade-up" data-aos-delay="60">အက်ပ်တွင် ဖတ်ရှုပြီးသော စာအုပ်များကို ဝဘ်ဆိုက်ပေါ်တွင် ပေါ်လာစေရန် အောက်ပါအဆင့်များအတိုင်း လိုက်နာ ဖတ်ရှုပါက ဝက်ဆိုဒ်တွင် ဖော်ပြပါမည်။</p>
+                    <ol class="about-steps" lang="my" data-aos="fade-up" data-aos-delay="90">
                         <li>
                             <h3>အက်ပ်၏ စာဖတ်စနစ်ဖြင့်သာ ဖတ်ပါ</h3>
                             <p>စာအုပ်ကို အက်ပ်အတွင်းရှိ စာဖတ်စနစ်ဖြင့် ပုံမှန်အတိုင်းဖတ်ပါ။</p>
@@ -727,23 +967,23 @@
                     </ol>
                     <div class="about-stats-grid">
                         <article class="about-stat" data-aos="fade-up">
-                            <strong>၃ မျက်နှာ</strong>
-                            <span>အနည်းဆုံး ဖတ်ရန်</span>
+                            <strong lang="my">၃ မျက်နှာ</strong>
+                            <span lang="my">အနည်းဆုံး ဖတ်ရန်</span>
                         </article>
                         <article class="about-stat" data-aos="fade-up" data-aos-delay="70">
-                            <strong>၁၀ စက္ကန့်</strong>
-                            <span>အနည်းဆုံး ဖတ်ချိန်</span>
+                            <strong lang="my">၁၀ စက္ကန့်</strong>
+                            <span lang="my">အနည်းဆုံး ဖတ်ချိန်</span>
                         </article>
                         <article class="about-stat" data-aos="fade-up" data-aos-delay="140">
-                            <strong>၉၀%</strong>
-                            <span>စာအုပ်တို — 29 မျက်နှာအောက်</span>
+                            <strong lang="my">၉၀%</strong>
+                            <span lang="my">စာအုပ်တို — 29 မျက်နှာအောက်</span>
                         </article>
                         <article class="about-stat" data-aos="fade-up" data-aos-delay="210">
-                            <strong>၇၅%</strong>
-                            <span>စာအုပ်ရှည် — 29 မျက်နှာအထက်</span>
+                            <strong lang="my">၇၅%</strong>
+                            <span lang="my">စာအုပ်ရှည် — 29 မျက်နှာအထက်</span>
                         </article>
                     </div>
-                    <ul class="about-notes" data-aos="fade-up">
+                    <ul class="about-notes" lang="my" data-aos="fade-up">
                         <li>အင်တာနက်မရှိသော်လည်း အချက်လက်အား သိမ်းထားပြီး နောက်မှ အလိုအလျောက် တင်ပေးပါသည်။</li>
                         <li>တင်မရသေးသော စာအုပ်များတွင် ? အမှတ်အသားဖြင့် အကြောင်းရင်းကို ဖော်ပြထားပြီး ပြည်စုံပါက ဝက်ဆိုဒ်တွင် တင်ပါသည်။</li>
                         <li>စာဖတ်မှုအချက်လက်အောင်မြင်ပါက စာအုပ်သည် Completed တွင်မြင်နိင်ပြီး ဝက်ဆိုဒ်တွင်လည်း မြင်နိင်ပါသည်။</li>
@@ -758,7 +998,7 @@
                         <p class="eyebrow">Credits</p>
                         <h2 id="sources-title">Where the books come from</h2>
                     </div>
-                    <p class="about-prose" id="about-sources-lead" data-aos="fade-up" data-aos-delay="60"></p>
+                    <p class="about-prose" lang="my" id="about-sources-lead" data-aos="fade-up" data-aos-delay="60"></p>
                     <div class="about-sources" id="about-sources" data-aos="fade-up" data-aos-delay="90"></div>
                 </div>
             </section>
@@ -770,7 +1010,7 @@
                         <h2 id="copyright-title">Takedown requests</h2>
                     </div>
                     <div class="about-callout" data-aos="fade-up" data-aos-delay="60">
-                        <p class="about-prose" id="about-copyright"></p>
+                        <p class="about-prose" lang="my" id="about-copyright"></p>
                     </div>
                 </div>
             </section>
@@ -783,7 +1023,7 @@
                     </div>
                     <div class="about-note" data-aos="fade-up" data-aos-delay="60">
                         <span class="about-note-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 11 18-5v12L3 14v-3z" /><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" /></svg></span>
-                        <p class="about-prose" id="about-ads"></p>
+                        <p class="about-prose" lang="my" id="about-ads"></p>
                     </div>
                 </div>
             </section>
@@ -821,13 +1061,16 @@
             <div class="container">
                 <div class="footer-top">
                     <a class="footer-brand" href="/">
-                        <img src="assets/images/app-logo.png" alt="Sawlai Library logo">
+                        <img src="assets/images/app-logo.webp" alt="Sawlai Library logo" width="128" height="128">
                         <span>Sawlai Library</span>
                     </a>
-                    <ul class="social-links" aria-label="Social links">
+                    <ul class="social-links" aria-label="Footer links">
                         <li><a href="/">Home</a></li>
-                        <li><a href="privacy-policy">Privacy</a></li>
-                        <li><a href="dmca">DMCA</a></li>
+                        <li><a href="/readers">Readers</a></li>
+                        <li><a href="/about-us">About</a></li>
+                        <li><a href="/privacy-policy">Privacy</a></li>
+                        <li><a href="/dmca">DMCA</a></li>
+                        <li><a href="https://t.me/shz421" target="_blank" rel="noopener">Telegram</a></li>
                     </ul>
                 </div>
                 <p class="copyright">Copyright 2024 - 2027  All Rights Reserved.</p>
@@ -835,11 +1078,9 @@
         </footer>
     </div>
 
-    <script src="assets/scripts/jquery.js"></script>
-    <script src="assets/scripts/bootstrap.min.js"></script>
     <script src="assets/scripts/aos.js"></script>
-    <script src="assets/scripts/site.js?v=14"></script>
-    <script src="assets/js/mobile-nav.js?v=1"></script>
+    <script src="assets/scripts/site.js?v=17"></script>
+    <script src="assets/js/mobile-nav.js?v=2"></script>
     <script>
     (function() {
         var API_URL = "https://lib.sawlai.com/json/Others/About-Us.json";

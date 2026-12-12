@@ -1,4 +1,4 @@
-﻿$(function () {
+﻿document.addEventListener("DOMContentLoaded", function () {
     const API_BASE = "https://lib.sawlai.com";
     const fetchJsonStrict = function (url) {
         return fetch(url).then(function (response) {
@@ -23,10 +23,16 @@
     };
 
     window.setTimeout(function () {
-        $("#preloader").fadeOut("slow");
+        var preloader = document.getElementById("preloader");
+        if (!preloader) return;
+        preloader.style.transition = "opacity 0.6s ease";
+        preloader.style.opacity = "0";
+        window.setTimeout(function () {
+            preloader.style.display = "none";
+        }, 650);
     }, 500);
 
-    const avatarFallback = "assets/images/app-logo.png";
+    const avatarFallback = "assets/images/app-logo.webp";
 
     const initialsOf = function (name) {
         const glyphs = Array.from(String(name || "").trim());
@@ -120,7 +126,9 @@
     const words = [
         "စာရေးဆရာများ",
         "နာမည်ကြီး စာအုပ်များ",
-        "စာအုပ်ပေါင်း ၂၆၀၀၀+",
+        "စာအုပ်ပေါင်း ၃၀,၀၀၀+",
+        "တိုင်းရင်းသားစာအုပ်များ",
+        "ဘာသာရေးစာအုပ်များ",
         "အင်္ဂလိပ် စာအုပ်များ",
         "အသံ စာအုပ်များ"
     ];

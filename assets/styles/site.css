@@ -301,9 +301,30 @@ html {
     margin: 16px 0 14px;
 }
 
+.h1-brand {
+    display: block;
+    margin-bottom: 10px;
+    color: var(--saw-accent-2);
+    font-size: clamp(0.68rem, 1.4vw, 0.86rem);
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    line-height: 1.4;
+    text-transform: uppercase;
+}
+
 .fixed-mm {
     display: inline-block;
     margin-right: 10px;
+}
+
+.hero-copy h1 .fixed-mm {
+    display: block;
+    margin-right: 0;
+}
+
+.hero-copy h1 .rotate-wrap {
+    display: block;
+    width: 100%;
 }
 
 .rotate-wrap {
@@ -640,6 +661,7 @@ main > section {
 .shot-card img {
     display: block;
     width: 100%;
+    height: auto;
     aspect-ratio: 368 / 679;
     object-fit: cover;
     border-radius: 12px;
@@ -2318,5 +2340,58 @@ main > section {
 @media (max-width: 480px) {
     .shot-card {
         flex-basis: 78%;
+    }
+}
+
+.feature-difference-cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 34px;
+}
+
+.feature-difference-cta::before,
+.feature-difference-cta::after {
+    content: "";
+    flex: 1 1 auto;
+    max-width: 170px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(87, 199, 255, 0.32));
+}
+
+.feature-difference-cta::after {
+    background: linear-gradient(90deg, rgba(87, 199, 255, 0.32), transparent);
+}
+
+.feature-difference-link {
+    gap: 10px;
+    padding: 14px 24px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+}
+
+.feature-difference-link svg {
+    width: 17px;
+    height: 17px;
+    transition: transform 0.24s ease;
+}
+
+.feature-difference-link:hover svg {
+    transform: translateX(4px);
+}
+
+@media (max-width: 480px) {
+    .feature-difference-cta {
+        margin-top: 28px;
+    }
+
+    .feature-difference-cta::before,
+    .feature-difference-cta::after {
+        display: none;
+    }
+
+    .feature-difference-link {
+        width: 100%;
     }
 }

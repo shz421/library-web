@@ -13,7 +13,7 @@
     const cardTop = host.querySelector('.card-top');
     const cardBottom = host.querySelector('.card-bottom');
     const cardLabels = [
-        ['26000+ Books', 'Audio Books'],
+        ['30,000+ Books', 'Audio Books'],
         ['Search Books & Audio', 'Title & Author'],
         ['Book Summary', 'Offline Reading'],
         ['Ethnic Books', 'Save & Share'],
