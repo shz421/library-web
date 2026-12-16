@@ -7,6 +7,7 @@
         home: '<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/>',
         users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
         download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>',
+        info: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/>',
         help: '<circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
         crown: '<path d="m2 4 3 12h14l3-12-6 7-4-7-4 7-6-7Z"/><path d="M5 20h14"/>',
         copyright: '<circle cx="12" cy="12" r="10"/><path d="M14.83 14.83a4 4 0 1 1 0-5.66"/>',
@@ -29,6 +30,7 @@
         var hash = (window.location.hash || "").toLowerCase();
 
         if (/readers|user-profile/.test(path)) return "readers";
+        if (/about-us/.test(path)) return "about";
         if (/dmca/.test(path)) return "copyright";
         if (/privacy-policy/.test(path)) return "policies";
 
@@ -62,6 +64,7 @@
             { key: "home", label: "Home", href: home ? "#home" : "/#home", icon: "home" },
             { key: "readers", label: "Readers", href: "readers", icon: "users" },
             { key: "download", label: "Download", href: home ? "#download" : "/#download", icon: "download" },
+            { key: "about", label: "About Us", href: "about-us", icon: "info" },
             { key: "faq", label: "FAQ", href: home ? "#faq" : "/#faq", icon: "help" }
         ];
         var secondary = [
