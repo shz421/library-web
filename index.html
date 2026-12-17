@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="assets/styles/aos.css">
     <link rel="stylesheet" href="assets/styles/style.css">
     <link rel="stylesheet" href="assets/styles/responsive.css">
-    <link rel="stylesheet" href="assets/styles/site.css?v=23">
+    <link rel="stylesheet" href="assets/styles/site.css?v=26">
     <link rel="stylesheet" href="assets/styles/mobile-nav.css?v=2">
     <link rel="stylesheet" href="assets/styles/3d-showcase.css?v=12">
     <link rel="stylesheet" href="assets/styles/library-theme.css">
@@ -333,25 +333,34 @@
                         <h2 id="download-title">Choose your platform</h2>
                     </div>
                     <div class="download-grid">
-                        <a class="download-card"
+                        <a class="download-card" data-platform="android"
                             href="https://play.google.com/store/apps/details?id=digital.online.books"
                             data-aos="saw-rise">
                             <span class="download-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814 13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893 2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198 2.807 1.626a1 1 0 0 1 0 1.73l-2.808 1.626L15.2 12l2.498-2.491zM5.864 2.658 16.802 8.99l-2.302 2.302-8.636-8.634z" /></svg></span>
                             <span class="download-name">Google Play</span>
                             <small lang="my">Android အတွက် ဒေါင်းလုပ်ရယူပါ</small>
+                            <span class="download-device-badge" data-device-badge hidden>Your device</span>
                         </a>
-                        <a class="download-card" href="https://testflight.apple.com/join/qSHPRaGD"
+                        <a class="download-card" data-platform="ios" href="https://testflight.apple.com/join/qSHPRaGD"
                             data-aos="saw-rise">
                             <span class="download-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.54c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.61-1.7-3.18-1.72-1.35-.14-2.64.79-3.33.79-.69 0-1.75-.77-2.87-.75-1.48.02-2.84.86-3.6 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.25 2.75 2.2 1.1-.04 1.52-.71 2.85-.71 1.33 0 1.7.71 2.87.69 1.18-.02 1.93-1.08 2.65-2.14.83-1.22 1.18-2.4 1.2-2.46-.03-.01-2.3-.88-2.32-3.53z" /><path d="M15.5 5.6c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.64-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z" /></svg></span>
                             <span class="download-name">Apple Store</span>
                             <small lang="my">iOS အတွက် ဒေါင်းလုပ်ရယူပါ</small>
+                            <span class="download-device-badge" data-device-badge hidden>Your device</span>
                         </a>
-                        <a class="download-card" href="https://lib.sawlai.com/Others/Sawlai-Library.zip"
+                        <a class="download-card" data-platform="windows" href="https://lib.sawlai.com/Others/Sawlai-Library.zip"
                             data-aos="saw-rise">
                             <span class="download-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 4.6l7.4-1v7.9H3V4.6zm8.4-1.1L21 2.2v9.3h-9.6V3.5zM3 12.5h7.4v7.9L3 19.4v-6.9zm8.4 0H21v9.3l-9.6-1.3v-8z" /></svg></span>
                             <span class="download-name">Windows App</span>
                             <small lang="my">ကွန်ပျူတာအတွက် ဒေါင်းလုပ်ရယူပါ</small>
+                            <span class="download-device-badge" data-device-badge hidden>Your device</span>
                         </a>
+                        <article class="download-card download-card-soon" data-platform="macos" data-aos="saw-rise">
+                            <span class="download-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4.5h14A2.5 2.5 0 0 1 21.5 7v9.5h-19V7A2.5 2.5 0 0 1 5 4.5zm1 2A1.5 1.5 0 0 0 4.5 8v6.5h15V8A1.5 1.5 0 0 0 18 6.5H6z"/><path d="M2 18h20a1 1 0 0 1 .95 1.32l-.25.75A2 2 0 0 1 20.8 21.4H3.2a2 2 0 0 1-1.9-1.33l-.25-.75A1 1 0 0 1 2 18zm7.5 1.5v.5h5v-.5h-5z"/></svg></span>
+                            <span class="download-device-badge" data-device-badge hidden>Your device</span>
+                            <span class="download-name">MacBook App</span>
+                            <small lang="my">MacBook အတွက် မကြာမီ ရရှိနိုင်ပါမည်</small>
+                        </article>
                     </div>
 
                     <a class="download-demo" href="https://www.facebook.com/share/v/1C2oXJ9LbC/"
@@ -502,7 +511,7 @@
     </div>
 
     <script src="assets/scripts/aos.js"></script>
-    <script src="assets/scripts/site.js?v=17"></script>
+    <script src="assets/scripts/site.js?v=19"></script>
     <script src="assets/js/mobile-nav.js?v=3"></script>
     <script src="assets/js/phone-showcase.js?v=9" defer></script>
 </body>

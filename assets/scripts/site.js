@@ -153,6 +153,39 @@
         }, 2400);
     }
 
+    var downloadPlatform = "";
+    (function () {
+        var ua = navigator.userAgent || "";
+        var plat = navigator.platform || "";
+        var hint = navigator.userAgentData && navigator.userAgentData.platform ? String(navigator.userAgentData.platform).toLowerCase() : "";
+        if (/android/i.test(ua)) downloadPlatform = "android";
+        else if (/iphone|ipad|ipod/i.test(ua)) downloadPlatform = "ios";
+        else if (hint === "macos") downloadPlatform = "macos";
+        else if (plat === "MacIntel" && navigator.maxTouchPoints > 1) downloadPlatform = "ios";
+        else if (/windows/i.test(ua) || /win/i.test(plat)) downloadPlatform = "windows";
+        else if (/macintosh|mac os x/i.test(ua) || /mac/i.test(plat)) downloadPlatform = "macos";
+        else if (hint === "android") downloadPlatform = "android";
+        else if (hint === "ios") downloadPlatform = "ios";
+        else if (hint === "windows") downloadPlatform = "windows";
+    })();
+
+    document.querySelectorAll(".download-card[data-platform]").forEach(function (card) {
+        var isMatch = card.getAttribute("data-platform") === downloadPlatform;
+        card.classList.toggle("is-your-device", isMatch);
+        var badge = card.querySelector("[data-device-badge]");
+        if (!badge) return;
+        badge.hidden = !isMatch;
+        if (isMatch) badge.textContent = "Your device";
+    });
+
+    if (downloadPlatform) {
+        var downloadGrid = document.querySelector(".download-grid");
+        if (downloadGrid) {
+            var matchingCard = downloadGrid.querySelector('.download-card[data-platform="' + downloadPlatform + '"]');
+            if (matchingCard) downloadGrid.prepend(matchingCard);
+        }
+    }
+
     document.querySelectorAll(".faq-toggle").forEach(function (btn) {
         btn.addEventListener("click", function () {
             const item = btn.closest(".faq-item");
